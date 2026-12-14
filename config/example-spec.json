@@ -1,0 +1,6 @@
+{
+  "paths": {
+    "/users": {"GET": {"security": true, "responses": ["200"]}},
+    "/health": {"GET": {"security": false, "responses": ["200"]}}
+  }
+}

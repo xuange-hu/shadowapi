@@ -1,0 +1,3 @@
+GET /users/123 200 auth=yes
+GET /internal/debug 200 auth=no
+GET /users 401 auth=no
